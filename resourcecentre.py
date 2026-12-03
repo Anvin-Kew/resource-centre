@@ -70,6 +70,8 @@ def add_item():
         desc = input("Enter description >")
         laptops.append([tag, desc, "Yes", ""])
         print("Laptop added.")
+    else:
+        print("Invalid item type.")
    
    
 def display_items():
@@ -77,9 +79,9 @@ def display_items():
     for i in cameras:
         if i[2] == "Yes":
             print(i[0], i[1])
-            for i in laptops:
-                if i[2] == "Yes":
-                     print(i[0], i[1])
+    for i in laptops:
+        if i[2] == "Yes":
+            print(i[0], i[1])
         
 def loan_item():
     print_header("Loan an item")
@@ -157,6 +159,7 @@ def go():
             display_counts()
         else:
             print("Invalid choice.")
+            
         choice = menu()
     print("Good bye.")
 
